@@ -185,7 +185,7 @@ def test_picture_that_starts_late(tmp_path):
 
 def test_variable_frame_rate_times(tmp_path):
     picture = "testsrc2=s=320x180:r=30:d=9,select='lt(t,3)+not(mod(n,3))',drawbox=c=gray:t=fill:enable='between(t,6,7)'"
-    problems = failed(make(tmp_path / "a.mp4", picture, seconds=9, extra=("-vsync", "vfr")))
+    problems = failed(make(tmp_path / "a.mp4", picture, seconds=9))
     assert problems["empty"].times == [pytest.approx((6, 7), abs=0.15)]
     assert "frame-rate" in problems
 

@@ -1,5 +1,7 @@
 # reelcheck
 
+[![tests](https://github.com/Necromancer29/reelcheck/actions/workflows/tests.yml/badge.svg)](https://github.com/Necromancer29/reelcheck/actions/workflows/tests.yml)
+
 Find what is wrong with a finished video **before** you send it.
 
 ```
